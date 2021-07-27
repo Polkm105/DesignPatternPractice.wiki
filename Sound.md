@@ -5,8 +5,6 @@ This section contains all functions relating to CP_Sounds
 ```C
 int testingCode;
 
-[CP_Sound](#CP_Sound) test;
-
 ```
 
 == Related ==                           
