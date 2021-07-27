@@ -22,10 +22,12 @@ This section contains all functions relating to CP_Sounds
 Load a [CP_Sound](Sound) by inputting the file path of the sound file as a string (const char*).
 
 ## Function
-```C [CP_Sound](Sound) CP_Sound_Load(const char* filepath);```
+```C 
+CP_Sound CP_Sound_Load(const char* filepath); 
+```
 
 ### Inputs
-* filepath - (const char*) The path to the sound file that you want to load.
+* filepath - The path to the sound file that you want to load.
 
 ### Return
 * [CP_Sound](Sound) - The loaded sound, returns NULL if the sound could not be loaded
