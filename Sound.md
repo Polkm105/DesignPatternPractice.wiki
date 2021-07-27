@@ -1,6 +1,6 @@
 This section contains all functions relating to CP_Sounds
 
-# Functions
+# Table Of Contents
 * [CP_Sound_Load          ](#CP_Sound_Load)
 * [CP_Sound_LoadMusic     ](#CP_Sound_LoadMusic)
 * [CP_Sound_Free          ](#CP_Sound_Free)
