@@ -1,1 +1,1 @@
-[Hyperlink test](https://github.com/Polkm105/DesignPatternPractice/wiki/hyperlink-Test-page)
+Testing [Hyperlink test](https://github.com/Polkm105/DesignPatternPractice/wiki/hyperlink-Test-page)
