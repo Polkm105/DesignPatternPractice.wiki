@@ -2,6 +2,13 @@ This section contains all functions relating to CP_Sounds
 
 # CP_Sound_Load()
 
+```C
+int testingCode;
+
+[CP_Sound](#CP_Sound) test;
+
+```
+
 == Related ==                           
 * [GSDP:GAM100/CProcessing](Home)
 * [GSDP:GAM100/CProcessing/CP_Sound_SetGroupPitch()](#CP_Sound_SetGroupPitch)
