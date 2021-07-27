@@ -1,1 +1,18 @@
 This section contains all functions relating to CP_Sounds
+
+# CP_Sound_Load()
+# CP_Sound_LoadMusic()
+# CP_Sound_Free()
+# CP_Sound_Play()
+# CP_Sound_PlayMusic()
+# CP_Sound_PlayAdvanced()
+# CP_Sound_PauseAll()
+# CP_Sound_PauseGroup()
+# CP_Sound_ResumeAll()
+# CP_Sound_ResumeGroup()
+# CP_Sound_StopAll()
+# CP_Sound_StopGroup()
+# CP_Sound_SetGroupVolume()  
+# CP_Sound_GetGroupVolume()
+# CP_Sound_SetGroupPitch()
+# CP_Sound_GetGroupPitch() 
