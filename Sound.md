@@ -30,18 +30,36 @@ CP_Sound CP_Sound_Load(const char* filepath);
 * filepath - The path to the sound file that you want to load.
 
 ### Return
-* [CP_Sound](Sound) - The loaded sound, returns NULL if the sound could not be loaded
+* [CP_Sound](Sound) - The loaded sound, returns a NULL CP_Sound if the sound could not be loaded
 
 ## Example
 ```C
-int testingCode;
+CP_Sound mySound = NULL;
+ 
+void Init()
+{
+  mySound = CP_Sound_Load("./Assets/Justins_voice.wav");
+}
+ 
+void Update()
+{
+  CP_Graphics_ClearBackground(CP_Color_Create(255, 255, 255, 255));
+ 
+  CP_Sound_Play(mySound);
+}
+ 
+void Shutdown()
+{
+  CP_Sound_Free(mySound);
+}
 
 ```
 
-## Related                         
-* [GSDP:GAM100/CProcessing](Home)
-* [GSDP:GAM100/CProcessing/CP_Sound_SetGroupPitch()](#CP_Sound_SetGroupPitch)
-* [GSDP:GAM100/CProcessing/CP_Engine_Run](Engine/#CP_Engine_Run)
+## Related
+* [GSDP:GAM100/CProcessing/CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
+* [GSDP:GAM100/CProcessing/CP_Color_Create](Color/#CP_Color_Create)
+* [GSDP:GAM100/CProcessing/CP_Sound_Play](#CP_Sound_Play)
+* [GSDP:GAM100/CProcessing/CP_Sound_Free](#CP_Sound_Free)
 
 * [[GSDP:GAM100/CProcessing/CP_Sound_Load()          |CP_Sound_Load()          ]]
 * [[GSDP:GAM100/CProcessing/CP_Sound_LoadMusic()     |CP_Sound_LoadMusic()     ]]
