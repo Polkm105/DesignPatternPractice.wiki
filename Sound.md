@@ -3,8 +3,8 @@ This section contains all functions relating to CP_Sounds
 # CP_Sound_Load()
 
 == Related ==                           
-* [[GSDP:GAM100/CProcessing                          |Home                     ]]
-* [[GSDP:GAM100/CProcessing/CP_Sound                 |CP_Sound_Load()          ]]
+* [GSDP:GAM100/CProcessing](Home)
+* [GSDP:GAM100/CProcessing/CP_Sound](#CP_Sound_Load())
 * [[GSDP:GAM100/CProcessing/CP_Sound_Load()          |CP_Sound_Load()          ]]
 * [[GSDP:GAM100/CProcessing/CP_Sound_LoadMusic()     |CP_Sound_LoadMusic()     ]]
 * [[GSDP:GAM100/CProcessing/CP_Sound_Play()          |CP_Sound_Play()          ]]
