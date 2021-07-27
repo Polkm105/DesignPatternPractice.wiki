@@ -4,7 +4,7 @@ This section contains all functions relating to CP_Sounds
 
 == Related ==                           
 * [GSDP:GAM100/CProcessing](Home)
-* [GSDP:GAM100/CProcessing/CP_Sound_StopAll](#CP_Sound_StopAll())
+* [GSDP:GAM100/CProcessing/CP_Sound_SetGroupPitch](#CP_Sound_SetGroupPitch())
 * [[GSDP:GAM100/CProcessing/CP_Sound_Load()          |CP_Sound_Load()          ]]
 * [[GSDP:GAM100/CProcessing/CP_Sound_LoadMusic()     |CP_Sound_LoadMusic()     ]]
 * [[GSDP:GAM100/CProcessing/CP_Sound_Play()          |CP_Sound_Play()          ]]
