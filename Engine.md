@@ -40,7 +40,7 @@ int main(void)
 # CP_Engine_SetPostUpdateFunction()
 # Related Pages
 * [[GSDP:GAM100/CProcessing/CP_System_Size()|CP_System_Size()]]
-* [CP_Sound_StopAll](DesignPatternPractice/Sound/#CP_Sound_StopAll)
+* [CP_Sound_StopAll](Sound/#CP_Sound_StopAll)
 * [[GSDP:GAM100/CProcessing/CP_Settings_Background()|CP_Settings_Background()]]
 * [[GSDP:GAM100/CProcessing/CP_Color_Create()|CP_Color_Create()]]
 * [[GSDP:GAM100/CProcessing/CP_Graphics_DrawRect()|CP_Graphics_DrawRect()]]
