@@ -14,7 +14,7 @@ int testingCode;
 
 ```
 
-== Related ==                           
+## Related                         
 * [GSDP:GAM100/CProcessing](Home)
 * [GSDP:GAM100/CProcessing/CP_Sound_SetGroupPitch()](#CP_Sound_SetGroupPitch)
 * [GSDP:GAM100/CProcessing/CP_Engine_Run](Engine/#CP_Engine_Run)
