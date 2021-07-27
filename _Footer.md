@@ -17,7 +17,6 @@ Creates a [[GSDP:GAM100/CProcessing/CP_Image|CP_Image]] from the given data
 
 == Example ==
 ```c
-<syntaxhighlight lang='c'>
 CP_Image justinFace = NULL;
 
 void init()
