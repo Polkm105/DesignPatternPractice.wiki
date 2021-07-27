@@ -16,6 +16,7 @@ Creates a [[GSDP:GAM100/CProcessing/CP_Image|CP_Image]] from the given data
 *[[GSDP:GAM100/CProcessing/CP_Image|CP_Image]]- This function returns a new [[GSDP:GAM100/CProcessing/CP_Image|CP_Image]]
 
 == Example ==
+```c
 <syntaxhighlight lang='c'>
 CP_Image justinFace = NULL;
 
@@ -46,7 +47,7 @@ void shutdown()
   CP_Image_Free(justinFace);
 }
 
-</syntaxhighlight>
+```
 
 == Related ==                           
 * [[GSDP:GAM100/CProcessing                               |Main Page                     ]]
