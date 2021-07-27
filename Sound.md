@@ -3,7 +3,7 @@ This section contains all functions relating to CP_Sounds
 # CP_Sound_Load()
 Load a [[GSDP:GAM100/CProcessing/CP_Sound|CP_Sound]] by inputting the file path of the sound file as a string (const char*).
 
-### Parameters
+## Parameters
 CP_Sound_Load(const char* filepath)
 
 *filepath - (const char*) The path to the sound file that you want to load.
