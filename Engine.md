@@ -41,6 +41,14 @@ int main(void)
 }
 
 ```
+## Related
+
+* [CP_System_Size](System/#CP_System_Size)
+* [CP_Settings_Background](Settings/#CP_Settings_Background)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
+* [CP_Input_GetMouseX](Input/#CP_Input_GetMouseX)
+* [CP_Input_GetMouseY](Input/#CP_Input_GetMouseY)
 
 # CP_Engine_Terminate()
 ## Description
@@ -90,21 +98,16 @@ int main(void)
   CP_Engine_Run();    
 }
 ```
+## Related
+* [CP_Settings_Background](Settings/#CP_Settings_Background)
+* [CP_Settings_Fill](Settings/#CP_Settings_Fill)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
+* [CP_Input_KeyTriggered](Input/#CP_Input_KeyTriggered)
+* [CP_System_GetWindowHeight](System/#CP_System_GetWindowHeight)
 
 # CP_Engine_SetNextGameState()
 # CP_Engine_SetNextGameStateForced()
 # CP_Engine_SetPreUpdateFunction()
 # CP_Engine_SetPostUpdateFunction()
 # CP_Engine_GetWindowHandle()
-
-# Related Pages
-* [CP_System_Size](System/#CP_System_Size)
-* [CP_Sound_StopAll](Sound/#CP_Sound_StopAll)
-* [CP_Settings_Background](Settings/#CP_Settings_Background)
-* [CP_Settings_Fill](Settings/#CP_Settings_Fill)
-* [CP_Color_Create](Color/#CP_Color_Create)
-* [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
-* [CP_Input_GetMouseX](Input/#CP_Input_GetMouseX)
-* [CP_Input_GetMouseY](Input/#CP_Input_GetMouseY)
-* [CP_Input_KeyTriggered](Input/#CP_Input_KeyTriggered)
-* [CP_System_GetWindowHeight](System/#CP_System_GetWindowHeight)
