@@ -2,10 +2,10 @@ Here you'll find the documentation for all of the Engine functions.
 
 ## CP_Engine_Run()
 ### Description
-This function is what starts the CProcessing engine. Before calling '''CP_Engine_Run()''', [[GSDP:GAM100/CProcessing/CP_Engine_SetNextGameState()|CP_Engine_SetNextGameState()]] or [[GSDP:GAM100/CProcessing/CP_Engine_SetNextGameStateForced()|CP_Engine_SetNextGameStateForced()]] must be called to set the initial state of the program. Failing to do so will cause the program to end immediately.
+This function is what starts the CProcessing engine. Before calling **CP_Engine_Run()**, [[GSDP:GAM100/CProcessing/CP_Engine_SetNextGameState()|CP_Engine_SetNextGameState()]] or [[GSDP:GAM100/CProcessing/CP_Engine_SetNextGameStateForced()|CP_Engine_SetNextGameStateForced()]] must be called to set the initial state of the program. Failing to do so will cause the program to end immediately.
 
-== Example Usage ==
-<syntaxhighlight lang='c'>
+### Example Usage
+```C
 void init(void)
 {
   /* Set the size of the window */
@@ -30,9 +30,9 @@ int main(void)
   CP_Engine_Run();    
 }
 
-</syntaxhighlight>
+```
 
-== Related ==
+### Related
 * [[GSDP:GAM100/CProcessing                                   |Main Page]]
 * [[GSDP:GAM100/CProcessing/CP_Engine_Terminate()             |CP_Engine_Terminate()]]
 * [[GSDP:GAM100/CProcessing/CP_Engine_SetNextGameState()      |CP_Engine_SetNextGameState()]]
