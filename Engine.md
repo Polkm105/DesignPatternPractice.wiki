@@ -38,11 +38,12 @@ int main(void)
 # CP_Engine_SetNextGameStateForced()
 # CP_Engine_SetPreUpdateFunction()
 # CP_Engine_SetPostUpdateFunction()
+
 # Related Pages
-* [[GSDP:GAM100/CProcessing/CP_System_Size()|CP_System_Size()]]
+* [CP_System_Size](System/#CP_System_Size)
 * [CP_Sound_StopAll](Sound/#CP_Sound_StopAll)
-* [[GSDP:GAM100/CProcessing/CP_Settings_Background()|CP_Settings_Background()]]
-* [[GSDP:GAM100/CProcessing/CP_Color_Create()|CP_Color_Create()]]
-* [[GSDP:GAM100/CProcessing/CP_Graphics_DrawRect()|CP_Graphics_DrawRect()]]
-* [[GSDP:GAM100/CProcessing/CP_Input_GetMouseX()|CP_Input_GetMouseX()]]
-* [[GSDP:GAM100/CProcessing/CP_Input_GetMouseY()|CP_Input_GetMouseY()]]
+* [CP_Settings_Background](Settings/#CP_Settings_Background)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
+* [CP_Input_GetMouseX](Input/#CP_Input_GetMouseX)
+* [CP_Input_GetMouseY](Input/#CP_Input_GetMouseY)
