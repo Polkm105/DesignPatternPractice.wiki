@@ -49,7 +49,7 @@ void shutdown()
 ```
 
 == Related ==                           
-* [[GSDP:GAM100/CProcessing                               |Main Page                     ]]
+* [[GSDP:GAM100/CProcessing                               |Home                          ]]
 * [[GSDP:GAM100/CProcessing/CP_Image                      |CP_Image                      ]]
 * [[GSDP:GAM100/CProcessing/CP_Image_Load()               |CP_Image_Load()               ]]
 * [[GSDP:GAM100/CProcessing/CP_Image_Free()               |CP_Image_Free()               ]]
