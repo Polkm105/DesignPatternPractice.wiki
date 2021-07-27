@@ -71,10 +71,6 @@ void Shutdown()
 # CP_Sound_ResumeAll()
 # CP_Sound_ResumeGroup()
 # CP_Sound_StopAll()
-
-Text
-
-
 # CP_Sound_StopGroup()
 # CP_Sound_SetGroupVolume()  
 # CP_Sound_GetGroupVolume()
