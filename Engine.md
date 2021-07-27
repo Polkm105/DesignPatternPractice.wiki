@@ -14,7 +14,7 @@ Here you'll find the documentation for all of the Engine functions.
 This function is what starts the CProcessing engine. Before calling **CP_Engine_Run()**, 
 [CP_Engine_SetNextGameState](#CP_Engine_SetNextGameState) or [CP_Engine_SetNextGameStateForced](#CP_Engine_SetNextGameStateForced) must be called to set the initial state of the program. Failing to do so will cause the program to end immediately.
 
-## Example Usage
+## Example
 ```C
 void init(void)
 {
