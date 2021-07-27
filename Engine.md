@@ -1,5 +1,14 @@
 Here you'll find the documentation for all of the Engine functions.
 
+# Table of Contents
+* [CP_Engine_Run](#CP_Engine_Run)
+* [CP_Engine_Terminate](#CP_Engine_Terminate)
+* [CP_Engine_SetNextGameState](#CP_Engine_SetNextGameState)
+* [CP_Engine_SetNextGameStateForced](#CP_Engine_SetNextGameStateForced)
+* [CP_Engine_SetPreUpdateFunction](#CP_Engine_SetPreUpdateFunction)
+* [CP_Engine_SetPostUpdateFunction](#CP_Engine_SetPostUpdateFunction)
+* [CP_Engine_GetWindowHandle](#CP_Engine_GetWindowHandle)
+
 # CP_Engine_Run()
 ## Description
 This function is what starts the CProcessing engine. Before calling **CP_Engine_Run()**, 
