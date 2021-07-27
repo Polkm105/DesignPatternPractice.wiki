@@ -26,7 +26,7 @@ Load a [CP_Sound](Sound) by inputting the file path of the sound file as a strin
 CP_Sound CP_Sound_Load(const char* filepath); 
 ```
 
-### Inputs
+### Parameters
 * filepath - The path to the sound file that you want to load.
 
 ### Return
