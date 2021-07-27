@@ -19,7 +19,7 @@ This section contains all functions relating to CP_Sounds
 * [CP_Sound_GetGroupPitch ](#CP_Sound_GetGroupPitch)
 
 # CP_Sound_Load()
-Load a [[GSDP:GAM100/CProcessing/CP_Sound|CP_Sound]] by inputting the file path of the sound file as a string (const char*).
+Load a [CP_Sound](Sound) by inputting the file path of the sound file as a string (const char*).
 
 ## Function
 [CP_Sound](Sound) CP_Sound_Load(const char* filepath);
