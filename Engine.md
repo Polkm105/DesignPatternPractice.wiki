@@ -33,22 +33,16 @@ int main(void)
 
 ```
 
-## Related
-* [[GSDP:GAM100/CProcessing                                   |Main Page]]
-* [[GSDP:GAM100/CProcessing/CP_Engine_Terminate()             |CP_Engine_Terminate()]]
-* [[GSDP:GAM100/CProcessing/CP_Engine_SetNextGameState()      |CP_Engine_SetNextGameState()]]
-* [[GSDP:GAM100/CProcessing/CP_Engine_SetNextGameStateForced()|CP_Engine_SetNextGameStateForced()]]
-* [[GSDP:GAM100/CProcessing/CP_System_Size()|CP_System_Size()]]
-* [[GSDP:GAM100/CProcessing/CP_Settings_Background()|CP_Settings_Background()]]
-* [[GSDP:GAM100/CProcessing/CP_Color_Create()|CP_Color_Create()]]
-* [[GSDP:GAM100/CProcessing/CP_Graphics_DrawRect()|CP_Graphics_DrawRect()]]
-* [[GSDP:GAM100/CProcessing/CP_Input_GetMouseX()|CP_Input_GetMouseX()]]
-* [[GSDP:GAM100/CProcessing/CP_Input_GetMouseY()|CP_Input_GetMouseY()]]
-
-
-
 # CP_Engine_Terminate()
 # CP_Engine_SetNextGameState()
 # CP_Engine_SetNextGameStateForced()
 # CP_Engine_SetPreUpdateFunction()
 # CP_Engine_SetPostUpdateFunction()
+# Related Pages
+* [[GSDP:GAM100/CProcessing/CP_System_Size()|CP_System_Size()]]
+* [CP_Sound_StopAll](DesignPatternPractice/Sound/#CP_Sound_StopAll)
+* [[GSDP:GAM100/CProcessing/CP_Settings_Background()|CP_Settings_Background()]]
+* [[GSDP:GAM100/CProcessing/CP_Color_Create()|CP_Color_Create()]]
+* [[GSDP:GAM100/CProcessing/CP_Graphics_DrawRect()|CP_Graphics_DrawRect()]]
+* [[GSDP:GAM100/CProcessing/CP_Input_GetMouseX()|CP_Input_GetMouseX()]]
+* [[GSDP:GAM100/CProcessing/CP_Input_GetMouseY()|CP_Input_GetMouseY()]]
