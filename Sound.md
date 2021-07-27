@@ -56,14 +56,10 @@ void Shutdown()
 ```
 
 ## Related
-* [GSDP:GAM100/CProcessing/CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
-* [GSDP:GAM100/CProcessing/CP_Color_Create](Color/#CP_Color_Create)
-* [GSDP:GAM100/CProcessing/CP_Sound_Play](#CP_Sound_Play)
-* [GSDP:GAM100/CProcessing/CP_Sound_Free](#CP_Sound_Free)
-
-* [[GSDP:GAM100/CProcessing/CP_Sound_Load()          |CP_Sound_Load()          ]]
-* [[GSDP:GAM100/CProcessing/CP_Sound_LoadMusic()     |CP_Sound_LoadMusic()     ]]
-* [[GSDP:GAM100/CProcessing/CP_Sound_Play()          |CP_Sound_Play()          ]]
+* [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Sound_Play](#CP_Sound_Play)
+* [CP_Sound_Free](#CP_Sound_Free)
 
 # CP_Sound_LoadMusic()
 # CP_Sound_Free()
