@@ -27,10 +27,10 @@ CP_Sound CP_Sound_Load(const char* filepath);
 ```
 
 ### Parameters
-* filepath - The path to the sound file that you want to load.
+* filepath (const char*) - The path to the sound file that you want to load.
 
 ### Return
-* [CP_Sound](Sound) - The loaded sound, returns a NULL CP_Sound if the sound could not be loaded
+* [CP_Sound](Types/#CP_Sound) - The loaded sound, returns a NULL CP_Sound if the sound could not be loaded
 
 ## Example
 ```C
