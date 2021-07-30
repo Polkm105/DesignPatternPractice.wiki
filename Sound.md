@@ -52,7 +52,6 @@ void Shutdown()
 {
   CP_Sound_Free(mySound);
 }
-
 ```
 
 ## Related
@@ -261,7 +260,7 @@ void shutdown()
 # CP_Sound_StopGroup
 Stops all [CP_Sounds](Types/#CP_Sound) that are currently playing within a given group and resets them to their beginnings.
 
-## Prototype
+## Function
 ```C
 void CP_Sound_StopGroup(CP_SOUND_GROUP group);
 ```
@@ -318,7 +317,7 @@ void shutdown()
 # CP_Sound_SetGroupVolume  
 Sets the volume of all [CP_Sounds](Types/#CP_Sound) within the given [CP_SOUND_GROUP](Types/#CP_SOUND_GROUP).
 
-## Prototype
+## Function
 ```C
 void CP_Sound_SetGroupVolume(CP_SOUND_GROUP group, float volume)
 ```
@@ -379,7 +378,7 @@ void shutdown()
 # CP_Sound_GetGroupVolume
 Gets the volume modifier of all [CP_Sounds](Types/#CP_Sound) within the given [CP_SOUND_GROUP](Types/#CP_SOUND_GROUP).
 
-## Prototype
+## Function
 ```C
 float CP_Sound_GetGroupVolume(CP_SOUND_GROUP group)
 ```
