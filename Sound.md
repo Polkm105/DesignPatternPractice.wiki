@@ -72,7 +72,9 @@ void Shutdown()
 Resumes all [CP_Sounds](Types/#CP_Sounds) that are currently paused.
 
 ## Function
-void CP_Sound_ResumeAll(void)
+```C
+void CP_Sound_ResumeAll(void);
+```
 
 ### Parameters
 This function has no parameters
@@ -93,12 +95,12 @@ void init()
 
 void update()
 {
-  float songLength = 500;
+  float songLength = 5;
   static float timer = 0;
 
-  timer += 1;
+  timer += CP_System_GetDt();
 
-  CP_Settings_Background(CP_Color_Create(255, 255, 255, 255));
+  CP_Graphics_ClearBackground(CP_Color_Create(255, 255, 255, 255));
 
   CP_Sound_PlayAdvanced(mySound, 1, 1, TRUE, CP_SOUND_GROUP_3);
   CP_Sound_PlayAdvanced(mySecondSound, 1, 1, TRUE, CP_SOUND_GROUP_5);
