@@ -74,11 +74,15 @@ void Shutdown()
 # CP_Sound_StopGroup
 # CP_Sound_SetGroupVolume  
 # CP_Sound_GetGroupVolume
+
+
 # CP_Sound_SetGroupPitch
-Sets the pitch modifier of all [[GSDP:GAM100/CProcessing/CP_Sound|CP_Sounds]] within the given [[GSDP:GAM100/CProcessing/CP_SOUND_GROUP|CP_SOUND_GROUP]].
+Sets the pitch modifier of all [CP_Sounds](Types/#CP_Sound) within the given [CP_SOUND_GROUP](Types/#CP_SOUND_GROUP)
 
 ## Function
-void CP_Sound_SetGroupPitch([CP_SOUND_GROUP](Types/#CP_SOUND_GROUP) group, float pitch)
+```C
+void CP_Sound_SetGroupPitch(CP_SOUND_GROUP group, float pitch)
+```
 
 ### Parameters
 * group ([CP_SOUND_GROUP](Types/#CP_SOUND_GROUP)) - The sound group that you want to modify the pitch of
@@ -105,7 +109,7 @@ void update()
 
   timer += CP_System_GetDt();
 
-  CP_Settings_Background(CP_Color_Create(255, 255, 255, 255));
+  CP_Graphics_ClearBackground(CP_Color_Create(255, 255, 255, 255));
 
   CP_Sound_PlayAdvanced(mySound, 1, 1, TRUE, CP_SOUND_GROUP_3);
   CP_Sound_PlayAdvanced(mySecondSound, 1, 1, TRUE, CP_SOUND_GROUP_5);
@@ -127,6 +131,15 @@ void shutdown()
   CP_Sound_Free(mySecondSound);
 }
 ```
+
+## Related
+* [CP_Sound](Types/#CP_Sound)
+* [CP_Sound_Load](#CP_Sound_Load)
+* [CP_Sound_Free](#CP_Sound_Free)
+* [CP_Sound_PlayAdvanced](#CP_Sound_PlayAdvanced)
+* [CP_Sound_SetGroupPitch](#CP_Sound_SetGroupPitch)
+* [CP_Graphics_ClearBackground](Settings/#CP_Graphics_ClearBackground)
+* [CP_Color_Create](CP_Color/#CP_Color_Create)
 
 # CP_Sound_GetGroupPitch
 Gets the pitch modifier applied to all [CP_Sounds](Types/#CP_Sound) within the given [CP_SOUND_GROUP](Types/#CP_SOUND_GROUP).
