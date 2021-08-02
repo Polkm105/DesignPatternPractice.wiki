@@ -10,9 +10,13 @@ Here you'll find the documentation for all of the Engine functions.
 * [CP_Engine_GetWindowHandle](#CP_Engine_GetWindowHandle)
 
 # CP_Engine_Run()
-## Description
 This function is what starts the CProcessing engine. Before calling **CP_Engine_Run()**, 
 [CP_Engine_SetNextGameState](#CP_Engine_SetNextGameState) or [CP_Engine_SetNextGameStateForced](#CP_Engine_SetNextGameStateForced) must be called to set the initial state of the program. Failing to do so will cause the program to end immediately.
+
+## Function
+```C
+void CP_Engine_Run();
+```
 
 ## Example
 ```C
@@ -51,10 +55,14 @@ int main(void)
 * [CP_Input_GetMouseY](Input/#CP_Input_GetMouseY)
 
 # CP_Engine_Terminate()
-## Description
 This will end the program after completing the current frame.
 
-## Example Usage
+## Function
+```C
+void CP_Engine_Terminate();
+```
+
+## Example
 ```C
 // Horizontal position of the square
 float x_pos;
@@ -107,6 +115,52 @@ int main(void)
 * [CP_System_GetWindowHeight](System/#CP_System_GetWindowHeight)
 
 # CP_Engine_SetNextGameState()
+This sets the next state for the program to enter. This will call the shutdown function of the current state if own exists. Calling **CP_Engine_SetNextGameState()** on the same state you are currently in will have no effect, but calling [CP_Engine_SetNextGameStateForced](#CP_Engine_SetNextGameStateForced) will restart the current state.
+
+## Function
+```C
+CP_Engine_SetNextGameState(FunctionPtr init, FunctionPtr update, FunctionPtr shutdown)
+```
+
+### Parameters
+* init - (FunctionPtr) The name of the function called once when the state first begins. This can be NULL if no initialization is needed for your state.
+* update - (FunctionPtr) The name of the function called every frame to update the state.
+* shutdown - (FunctionPtr) The name of the function called when you leave a state. This occurs when you call **CP_Engine_SetNextGameState** or [CP_Engine_SetNextGameStateForced](#CP_Engine_SetNextGameStateForced) to change states. This can be NULL if no cleanup is needed for your state.
+
+## Example
+```C
+void init(void)
+{
+  /* Set the size of the window */
+  CP_System_Size(500, 500);
+}
+
+void update(void)
+{
+  /* Set the background color to black every frame */
+  CP_Settings_Background(CP_Color_Create(0, 0, 0, 255));
+
+  /* Draw a rectangle at the mouse position */
+  CP_Graphics_DrawRect(CP_Input_GetMouseX(), CP_Input_GetMouseY(), 50, 50);
+}
+
+int main(void)
+{
+  // Set the initial game state
+  CP_Engine_SetNextGameState(init, update, NULL);
+
+  // Run the program
+  CP_Engine_Run();    
+}
+```
+
+## Related
+* [CP_System_Size](System/#CP_System_Size)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Settings_Background](Settings/#CP_Settings_Background)
+* [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
+* [CP_Input_GetMouseX](Input/#CP_Input_GetMouseX)
+
 # CP_Engine_SetNextGameStateForced()
 # CP_Engine_SetPreUpdateFunction()
 # CP_Engine_SetPostUpdateFunction()
