@@ -7,7 +7,6 @@ Here you'll find the documentation for all of the Engine functions.
 * [CP_Engine_SetNextGameStateForced](#CP_Engine_SetNextGameStateForced)
 * [CP_Engine_SetPreUpdateFunction](#CP_Engine_SetPreUpdateFunction)
 * [CP_Engine_SetPostUpdateFunction](#CP_Engine_SetPostUpdateFunction)
-* [CP_Engine_GetWindowHandle](#CP_Engine_GetWindowHandle)
 
 # CP_Engine_Run()
 This function is what starts the CProcessing engine. Before calling **CP_Engine_Run()**, 
@@ -119,7 +118,7 @@ This sets the next state for the program to enter. This will call the shutdown f
 
 ## Function
 ```C
-CP_Engine_SetNextGameState(FunctionPtr init, FunctionPtr update, FunctionPtr shutdown)
+void CP_Engine_SetNextGameState(FunctionPtr init, FunctionPtr update, FunctionPtr shutdown);
 ```
 
 ### Parameters
@@ -162,6 +161,60 @@ int main(void)
 * [CP_Input_GetMouseX](Input/#CP_Input_GetMouseX)
 
 # CP_Engine_SetNextGameStateForced()
+This sets the next state for the program to enter. This will call the shutdown function of the current state if own exists. Calling **CP_Engine_SetNextGameStateForced()** allows you to reset your current game state, while [CP_Engine_SetNextGameStateForced](#CP_Engine_SetNextGameStateForced) with the current game state will not.
+
+## Function
+void CP_Engine_SetNextGameStateForced(FunctionPtr init, FunctionPtr update, FunctionPtr shutdown);
+
+### Parameters
+* init - (FunctionPtr) The name of the function called once when the state first begins. This can be NULL if no initialization is needed for your state.
+* update - (FunctionPtr) The name of the function called every frame to update the state.
+* shutdown - (FunctionPtr) The name of the function called when you leave a state. This occurs when you call [CP_Engine_SetNextGameState](#CP_Engine_SetNextGameState) or **CP_Engine_SetNextGameStateForced()** to change states. This can be NULL if no cleanup is needed for your state.
+
+## Example
+```C
+// Horizontal position of the square
+float x_pos;
+void init()
+{
+  // Start the square at the left of the screen
+  x_pos = 0;
+
+  // Set the square to draw yellow
+  CP_Settings_Fill(CP_Color_Create(255, 255, 0, 255));
+}
+
+void update()
+{
+  // Set background to black
+  CP_Settings_Background(CP_Color_Create(0, 0, 0, 255));
+
+  // Draw the square
+  CP_Graphics_DrawRect(x_pos, (float)CP_System_GetCanvasHeight() / 2.0f, 100, 100);
+  x_pos += 2;
+
+  // If space pressed, reset the state 
+  if (CP_Input_KeyTriggered(KEY_SPACE))
+    CP_Engine_SetNextGameStateForced(init, update, NULL);
+}
+
+int main(void)
+{
+  // Set the initial game state
+  CP_Engine_SetNextGameState(init, update, NULL);
+
+  // Run the program
+  CP_Engine_Run();    
+}
+```
+
+## Related
+* [CP_Settings_Fill](Settings/#CP_Settings_Fill)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Settings_Background](Settings/#CP_Settings_Background)
+* [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
+* [CP_System_GetCanvasHeight](System/#CP_System_GetCanvasHeight)
+* [CP_Input_KeyTriggered](Input/#CP_Input_KeyTriggered)
+
 # CP_Engine_SetPreUpdateFunction()
 # CP_Engine_SetPostUpdateFunction()
-# CP_Engine_GetWindowHandle()
