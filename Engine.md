@@ -28,7 +28,7 @@ void init(void)
 void update(void)
 {
   /* Set the background color to black every frame */
-  CP_Settings_Background(CP_Color_Create(0, 0, 0, 255));
+  CP_Graphics_ClearBackground(CP_Color_Create(0, 0, 0, 255));
 
   /* Draw a rectangle at the mouse position */
   CP_Graphics_DrawRect(CP_Input_GetMouseX(), CP_Input_GetMouseY(), 50, 50);
@@ -47,7 +47,7 @@ int main(void)
 ## Related
 
 * [CP_System_Size](System/#CP_System_Size)
-* [CP_Settings_Background](Settings/#CP_Settings_Background)
+* [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
 * [CP_Color_Create](Color/#CP_Color_Create)
 * [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
 * [CP_Input_GetMouseX](Input/#CP_Input_GetMouseX)
@@ -77,7 +77,7 @@ void init()
 void update()
 {
   // Set background to black
-  CP_Settings_Background(CP_Color_Create(0, 0, 0, 255));
+  CP_Graphics_ClearBackground(CP_Color_Create(0, 0, 0, 255));
 
   // Draw the square
   CP_Graphics_DrawRect(x_pos, (float)CP_System_GetWindowHeight()/ 2.0f, 100, 100);
@@ -106,7 +106,7 @@ int main(void)
 }
 ```
 ## Related
-* [CP_Settings_Background](Settings/#CP_Settings_Background)
+* [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
 * [CP_Settings_Fill](Settings/#CP_Settings_Fill)
 * [CP_Color_Create](Color/#CP_Color_Create)
 * [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
@@ -137,7 +137,7 @@ void init(void)
 void update(void)
 {
   /* Set the background color to black every frame */
-  CP_Settings_Background(CP_Color_Create(0, 0, 0, 255));
+  CP_Graphics_ClearBackground(CP_Color_Create(0, 0, 0, 255));
 
   /* Draw a rectangle at the mouse position */
   CP_Graphics_DrawRect(CP_Input_GetMouseX(), CP_Input_GetMouseY(), 50, 50);
@@ -156,7 +156,7 @@ int main(void)
 ## Related
 * [CP_System_Size](System/#CP_System_Size)
 * [CP_Color_Create](Color/#CP_Color_Create)
-* [CP_Settings_Background](Settings/#CP_Settings_Background)
+* [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
 * [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
 * [CP_Input_GetMouseX](Input/#CP_Input_GetMouseX)
 
@@ -187,7 +187,7 @@ void init()
 void update()
 {
   // Set background to black
-  CP_Settings_Background(CP_Color_Create(0, 0, 0, 255));
+  CP_Graphics_ClearBackground(CP_Color_Create(0, 0, 0, 255));
 
   // Draw the square
   CP_Graphics_DrawRect(x_pos, (float)CP_System_GetCanvasHeight() / 2.0f, 100, 100);
@@ -211,7 +211,7 @@ int main(void)
 ## Related
 * [CP_Settings_Fill](Settings/#CP_Settings_Fill)
 * [CP_Color_Create](Color/#CP_Color_Create)
-* [CP_Settings_Background](Settings/#CP_Settings_Background)
+* [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
 * [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
 * [CP_System_GetCanvasHeight](System/#CP_System_GetCanvasHeight)
 * [CP_Input_KeyTriggered](Input/#CP_Input_KeyTriggered)
