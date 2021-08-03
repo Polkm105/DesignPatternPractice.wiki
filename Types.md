@@ -45,6 +45,14 @@ A type used to store loaded sounds.
 * [CP_Sound_Free](Sound/#CP_Sound_Free)
 
 # CP_Font
+A type used to store loaded fonts.
+
+## Related
+* [All Font Functions](Font)
+* [CP_Font_Load](Font/#CP_Font_Load)
+* [CP_Font_Set](Font/#CP_Font_Set)
+* [CP_Font_Free](Font/#CP_Font_Free)
+
 # CP_Color
 # CP_ColorHSL
 # CP_LINE_CAP_MODE
