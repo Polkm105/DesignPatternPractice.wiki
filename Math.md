@@ -1,4 +1,4 @@
-This section contains all functions relating to CP_Mathf
+This section contains all functions relating to CP_Math
 
 # Table Of Contents
 * [CP_Math_ClampInt](#CP_Math_ClampInt)
