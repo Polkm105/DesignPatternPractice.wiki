@@ -28,6 +28,7 @@ This section contains all functions relating to CP_System
 # CP_System_GetDisplayWidth  
 # CP_System_GetDisplayHeight 
 # CP_System_GetWindowHandle
+Returns the window handle (HWND) of the program running. See https://docs.microsoft.com/en-us/windows/win32/apiindex/windows-api-list for windows.h documentation and examples.
 # CP_System_SetWindowTitle   
 # CP_System_ShowCursor         
 # CP_System_GetFrameCount 
