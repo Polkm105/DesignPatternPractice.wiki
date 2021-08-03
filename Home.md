@@ -3,7 +3,7 @@ Welcome to the DesignPatternPractice wiki!
 This will be used to practice formatting and hyperlinking as well as code documentation
 
 # Documentation 
-- [Engine](Engine `(Partial)`)
+- [Engine](Engine \(Partial\))
 - [System](System)
 - [Settings](Settings)
 - [Color](Color)
