@@ -12,7 +12,6 @@ This section contains all functions relating to CP_System
 * [CP_System_GetWindowHandle   ](#CP_System_GetWindowHandle)
 * [CP_System_SetWindowTitle    ](#CP_System_SetWindowTitle)
 * [CP_System_ShowCursor        ](#CP_System_ShowCursor)
-* [CP_System_ShowConsole       ](#CP_System_ShowConsole)
 * [CP_System_GetFrameCount     ](#CP_System_GetFrameCount)
 * [CP_System_GetFrameRate      ](#CP_System_GetFrameRate)
 * [CP_System_SetFrameRate      ](#CP_System_SetFrameRate)
@@ -30,8 +29,7 @@ This section contains all functions relating to CP_System
 # CP_System_GetDisplayHeight 
 # CP_System_GetWindowHandle
 # CP_System_SetWindowTitle   
-# CP_System_ShowCursor     
-# CP_System_ShowConsole     
+# CP_System_ShowCursor         
 # CP_System_GetFrameCount 
 # CP_System_GetFrameRate
 # CP_System_SetFrameRate
