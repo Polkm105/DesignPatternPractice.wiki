@@ -24,7 +24,17 @@ This section contains all C_Processing types declared in cprocessing_common.h
 * [CP_MAX_GAMEPADS](#CP_MAX_GAMEPADS)
 
 # CP_BOOL
+A TRUE (1) or FALSE (0) type.
+
 # CP_Image
+A type used to store loaded images. 
+
+## Related
+* [All Image Functions](Image)
+* [CP_Image_Load](Image/#CP_Image_Load)
+* [CP_Image_Draw](Image/#CP_Image_Draw) 
+* [CP_Image_Free](Image/#CP_Image_Free)
+
 # CP_Sound
 # CP_Font
 # CP_Color
