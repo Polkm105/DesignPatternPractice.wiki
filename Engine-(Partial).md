@@ -17,6 +17,12 @@ This function is what starts the CProcessing engine. Before calling **CP_Engine_
 void CP_Engine_Run();
 ```
 
+### Parameters
+This function has no parameters.
+
+### Return
+This function does not return anything.
+
 ## Example
 ```C
 void init(void)
@@ -60,6 +66,12 @@ This will end the program after completing the current frame.
 ```C
 void CP_Engine_Terminate();
 ```
+
+### Parameters
+This function has no parameters.
+
+### Return
+This function does not return anything.
 
 ## Example
 ```C
