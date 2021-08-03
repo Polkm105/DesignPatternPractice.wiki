@@ -36,6 +36,14 @@ A type used to store loaded images.
 * [CP_Image_Free](Image/#CP_Image_Free)
 
 # CP_Sound
+A type used to store loaded sounds.
+
+## Related
+* [All Sound Functions](Sound)
+* [CP_Sound_Load](Sound/#CP_Sound_Load)
+* [CP_Sound_Play](Sound/#CP_Sound_Play)
+* [CP_Sound_Free](Sound/#CP_Sound_Free)
+
 # CP_Font
 # CP_Color
 # CP_ColorHSL
