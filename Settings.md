@@ -1,7 +1,6 @@
 This section contains all functions relating to CP_Settings
 
 # Table Of Contents
-* [CP_Settings_Background](#CP_Settings_Background)
 * [CP_Settings_Fill](#CP_Settings_Fill)
 * [CP_Settings_NoFill](#CP_Settings_NoFill)
 * [CP_Settings_Stroke](#CP_Settings_Stroke)
@@ -18,17 +17,17 @@ This section contains all functions relating to CP_Settings
 * [CP_Settings_BlendMode](#CP_Settings_BlendMode)
 * [CP_Settings_ImageFilterMode](#CP_Settings_ImageFilterMode)
 * [CP_Settings_ImageWrapMode](#CP_Settings_ImageWrapMode)
-* [CP_Settings_Save](#CP_Settings_Save)
-* [CP_Settings_Restore](#CP_Settings_Restore)
-* [CP_Settings_ApplyMatrix](#CP_Settings_ApplyMatrix)
-* [CP_Settings_ResetMatrix](#CP_Settings_ResetMatrix)
+* [CP_Settings_TextSize](#CP_Settings_TextSize)
+* [CP_Settings_TextAlignment](#CP_Settings_TextAlignment)
 * [CP_Settings_Scale](#CP_Settings_Scale)
 * [CP_Settings_Rotate](#CP_Settings_Rotate)
 * [CP_Settings_Translate](#CP_Settings_Translate)
-* [CP_Settings_TextSize](#CP_Settings_TextSize)
-* [CP_Settings_TextAlignment](#CP_Settings_TextAlignment)
+* [CP_Settings_ApplyMatrix](#CP_Settings_ApplyMatrix)
+* [CP_Settings_ResetMatrix](#CP_Settings_ResetMatrix)
+* [CP_Settings_Save](#CP_Settings_Save)
+* [CP_Settings_Restore](#CP_Settings_Restore)
 
-# CP_Settings_Background
+
 # CP_Settings_Fill
 # CP_Settings_NoFill
 # CP_Settings_Stroke
@@ -45,12 +44,15 @@ This section contains all functions relating to CP_Settings
 # CP_Settings_BlendMode
 # CP_Settings_ImageFilterMode
 # CP_Settings_ImageWrapMode
-# CP_Settings_Save
-# CP_Settings_Restore
-# CP_Settings_ApplyMatrix
-# CP_Settings_ResetMatrix
+# CP_Settings_TextSize
+# CP_Settings_TextAlignment
 # CP_Settings_Scale
 # CP_Settings_Rotate
 # CP_Settings_Translate
-# CP_Settings_TextSize
-# CP_Settings_TextAlignment
+# CP_Settings_ApplyMatrix
+# CP_Settings_ResetMatrix
+# CP_Settings_Save
+# CP_Settings_Restore
+
+
+
