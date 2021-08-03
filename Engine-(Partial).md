@@ -138,6 +138,9 @@ void CP_Engine_SetNextGameState(FunctionPtr init, FunctionPtr update, FunctionPt
 * update - (FunctionPtr) The name of the function called every frame to update the state.
 * shutdown - (FunctionPtr) The name of the function called when you leave a state. This occurs when you call **CP_Engine_SetNextGameState** or [CP_Engine_SetNextGameStateForced](#CP_Engine_SetNextGameStateForced) to change states. This can be NULL if no cleanup is needed for your state.
 
+### Return
+This function does not return anything.
+
 ## Example
 ```C
 void init(void)
@@ -182,6 +185,9 @@ void CP_Engine_SetNextGameStateForced(FunctionPtr init, FunctionPtr update, Func
 * init - (FunctionPtr) The name of the function called once when the state first begins. This can be NULL if no initialization is needed for your state.
 * update - (FunctionPtr) The name of the function called every frame to update the state.
 * shutdown - (FunctionPtr) The name of the function called when you leave a state. This occurs when you call [CP_Engine_SetNextGameState](#CP_Engine_SetNextGameState) or **CP_Engine_SetNextGameStateForced()** to change states. This can be NULL if no cleanup is needed for your state.
+
+### Return
+This function does not return anything.
 
 ## Example
 ```C
