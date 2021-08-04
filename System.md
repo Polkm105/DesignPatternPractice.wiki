@@ -164,6 +164,146 @@ void update(void)
 * [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
 * [CP_Font_DrawText](Font/#CP_Font_DrawText)
 
-# CP_System_GetDt     
+# CP_System_GetDt
+Returns the elapsed time from the last frame.  This is very important when making frame independent calculations such as movement or physics.
+
+## Function
+```C
+float CP_System_GetDt(void);
+```
+
+### Parameters
+This function has no parameters.
+
+### Return
+float
+
+## Example
+```C
+void init(void)
+{
+    // initialize settings
+    CP_Settings_TextSize(150);
+    CP_Settings_TextAlignment(CP_TEXT_ALIGN_H_CENTER, CP_TEXT_ALIGN_V_MIDDLE);
+    CP_Settings_Fill(CP_Color_Create(100, 20, 100, 255));
+}
+
+void update(void)
+{
+    // clear the background
+    CP_Graphics_ClearBackground(CP_Color_Create(200, 200, 200, 255));
+
+    // get dt and then print total elapsed time
+    float currentElapsedTime = CP_System_GetDt();
+    static float totalElapsedTime = 0;
+    totalElapsedTime += currentElapsedTime;
+
+    char buffer[16] = { 0 };
+    sprintf_s(buffer, _countof(buffer), "%.2f", totalElapsedTime);
+    CP_Font_DrawText(buffer, 200, 200);
+}
+```
+
+## Related
+* [CP_Settings_TextSize](Settings/#CP_Settings_TextSize)
+* [CP_Settings_TextAlignment](Settings/#CP_Settings_TextAlignment)
+* [CP_Settings_Fill](Settings/#CP_Settings_Fill)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
+* [CP_Font_DrawText](Font/#CP_Font_DrawText)
+
 # CP_System_GetMillis
+Returns the total milliseconds from the start of the program.
+
+NOTE: This number is always increasing and cannot be changed or reset by the user.
+
+## Function
+```C
+float CP_System_GetMillis(void);
+```
+
+### Parameters
+This function has no parameters.
+
+### Return
+float
+
+## Example
+```C
+void init(void)
+{
+    // initialize settings
+    CP_Settings_TextSize(150);
+    CP_Settings_TextAlignment(CP_TEXT_ALIGN_H_CENTER, CP_TEXT_ALIGN_V_MIDDLE);
+    CP_Settings_Fill(CP_Color_Create(100, 20, 100, 255));
+}
+
+void update(void) 
+{
+    // clear the background
+    CP_Graphics_ClearBackground(CP_Color_Create(200, 200, 200, 255));
+
+    // print milliseconds since program start
+    float totalMillis = CP_System_GetMillis();
+
+    char buffer[16] = { 0 };
+    sprintf_s(buffer, _countof(buffer), "%.1f", totalMillis);
+    CP_Font_DrawText(buffer, 200, 200);
+}
+```
+
+## Related
+* [CP_Settings_TextSize](Settings/#CP_Settings_TextSize)
+* [CP_Settings_TextAlignment](Settings/#CP_Settings_TextAlignment)
+* [CP_Settings_Fill](Settings/#CP_Settings_Fill)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
+* [CP_Font_DrawText](Font/#CP_Font_DrawText)
+
 # CP_System_GetSeconds
+Returns the total number of seconds from the start of the program.
+
+NOTE: This number is always increasing and cannot be changed or reset by the user.
+
+## Function
+```C
+float CP_System_GetSeconds(void);
+```
+
+### Parameters
+This function has no parameters.
+
+### Return
+float
+
+## Example
+```C
+void init(void)
+{
+    // initialize settings
+    CP_Settings_TextSize(150);
+    CP_Settings_TextAlignment(CP_TEXT_ALIGN_H_CENTER, CP_TEXT_ALIGN_V_MIDDLE);
+    CP_Settings_Fill(CP_Color_Create(100, 20, 100, 255));
+}
+
+void update(void) 
+{
+    // clear the background
+    CP_Graphics_ClearBackground(CP_Color_Create(200, 200, 200, 255));
+
+    // print seconds since program start
+    float totalSeconds = CP_System_GetSeconds();
+
+    char buffer[16] = { 0 };
+    sprintf_s(buffer, _countof(buffer), "%.2f", totalSeconds);
+    CP_Font_DrawText(buffer, 200, 200);
+}
+```
+
+## Related
+* [CP_Settings_TextSize](Settings/#CP_Settings_TextSize)
+* [CP_Settings_TextAlignment](Settings/#CP_Settings_TextAlignment)
+* [CP_Settings_Fill](Settings/#CP_Settings_Fill)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
+* [CP_Font_DrawText](Font/#CP_Font_DrawText)
