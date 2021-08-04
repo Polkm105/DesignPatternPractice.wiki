@@ -1,3 +1,5 @@
+***PARTIAL***
+
 This section contains all functions relating to CP_System
 
 # Table Of Contents
