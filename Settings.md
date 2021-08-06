@@ -59,7 +59,7 @@ This function does not return anything.
 void update() 
 {
     // set the background color to gray
-    CP_Settings_Background(CP_Color_Create(200, 200, 200, 255));
+    CP_Graphics_ClearBackground(CP_Color_Create(200, 200, 200, 255));
 
     // set the rectangle drawing mode to CENTER
     CP_Settings_RectMode(CP_POSITION_CENTER);
@@ -97,7 +97,7 @@ This function does not return anything.
 void update() 
 {
     // set the background color to gray
-    CP_Settings_Background(CP_Color_Create(200, 200, 200, 255));
+    CP_Graphics_ClearBackground(CP_Color_Create(200, 200, 200, 255));
 
     // set the rectangle drawing mode to CENTER
     CP_Settings_EllipseMode(CP_POSITION_CENTER);
