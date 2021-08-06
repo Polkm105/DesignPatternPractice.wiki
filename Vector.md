@@ -1,3 +1,5 @@
+***COMPLETE***
+
 This section contains all functions relating to CP_Vector
 
 # Table Of Contents
