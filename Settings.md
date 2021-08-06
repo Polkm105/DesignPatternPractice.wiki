@@ -77,6 +77,43 @@ void update()
 * [CP_System_GetWindowHeight](System/#CP_System_GetWindowHeight)
 
 # CP_Settings_EllipseMode
+Lets you set the way ellipses and circles will be drawn. Check [CP_POSITION_MODE](Types/#CP_POSITION_MODE) for options on which modes you can set. Defaults to CP_POSITION_CENTER.
+
+## Function
+```C
+void CP_Settings_EllipseMode(CP_POSITION_MODE mode);
+```
+
+### Parameters
+mode - This is one of the [CP_POSITION_MODE](Types/#CP_POSITION_MODE) values.
+
+### Return
+This function does not return anything.
+
+## Example
+```C
+void update() 
+{
+    // set the background color to gray
+    CP_Settings_Background(CP_Color_Create(200, 200, 200, 255));
+
+    // set the rectangle drawing mode to CENTER
+    CP_Settings_EllipseMode(CP_POSITION_CENTER);
+
+    // draw a rectangle at the center of the screen, half the size of the screen
+    CP_Graphics_DrawRect(CP_System_GetWindowWidth() / 2.0f, CP_System_GetWindowHeight() / 2.0f,
+                         CP_System_GetWindowWidth() / 2.0f, CP_System_GetWindowHeight() / 2.0f);
+}
+```
+
+## Related
+* [CP_POSITION_MODE](Types/#CP_POSITION_MODE)
+* [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
+* [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_System_GetWindowWidth](System/#CP_System_GetWindowWidth)
+* [CP_System_GetWindowHeight](System/#CP_System_GetWindowHeight)
+
 # CP_Settings_ImageMode
 # CP_Settings_BlendMode
 # CP_Settings_ImageFilterMode
