@@ -34,7 +34,7 @@ void init()
     CP_Color color1 = CP_Color_Create(255, 40, 100, 255);
     
     // Set the background with color1 (berry red)
-    CP_Settings_Background(color1);
+    CP_Graphics_ClearBackground(color1);
     
     // Create a color and pass it directly as a function parameter
     CP_Settings_Fill(CP_Color_Create(0, 200, 255, 255));
@@ -103,7 +103,7 @@ void update()
     CP_Color lerp = CP_Color_Lerp(lerpx1, lerpx2, my);
     
     // Set the background based on the lerp
-    CP_Settings_Background(lerp);
+    CP_Graphics_ClearBackground(lerp);
 }
 ```
 
@@ -117,6 +117,46 @@ void update()
 * [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
 
 # CP_Color_FromColorHSL
+Converts a [CP_ColorHSL](Types/#CP_ColorHSL) to a [CP_Color](Types/#CP_Color).
+
+NOTE: All graphics and settings functions within CProcessing expect colors in RGB format ([CP_Color](Types/#CP_Color)) so you will be required to convert using this function if you are using HSL ([CP_ColorHSL](Types/#CP_ColorHSL)) formats for various effects.
+
+## Function
+```C
+CP_Color CP_Color_FromColorHSL(CP_ColorHSL hsl);
+```
+
+### Parameters
+* hsl - ([CP_ColorHSL](Types/#CP_ColorHSL)) The HSL value to be converted to RGB.
+
+### Return
+This function returns a [CP_Color](Types/#CP_Color) type.
+
+## Example
+```C
+void update(void)
+{
+    // Get the current framecount and set the background to black
+    int frameCount = CP_System_GetFrameCount();
+    CP_Graphics_ClearBackground(CP_Color_Create(0, 0, 0, 255));
+    
+    // Use framecount to slowly change the HSV color through all colors of the rainbow
+    CP_ColorHSV hsv = CP_ColorHSL_Create(360 - (frameCount * 3), 100, 50, 255);
+    
+    // Convert from HSV to RGB to be used as the fill color and draw a rectangle
+    CP_Settings_Fill(CP_Color_FromColorHSV(hsv));
+    CP_Graphics_DrawRectAdvanced(10, 10, 380, 380, 0, 20);
+}
+```
+
+## Related
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_ColorHSL_Create](Color/#CP_ColorHSL_Create)
+* [CP_System_GetFrameCount](System/#CP_System_GetFrameCount)
+* [CP_Settings_Fill](Settings/#CP_Settings_Fill)
+* [CP_Graphics_DrawRectAdvanced](Graphics/#CP_Graphics_DrawRectAdvanced)
+* [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
+
 # CP_ColorHSL_Create
 # CP_ColorHSL_Lerp
 # CP_ColorHSL_FromColor
