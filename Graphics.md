@@ -28,8 +28,8 @@ void CP_Graphics_DrawPoint(float x, float y);
 ```
 
 ### Parameters
-*x - (float) The horizontal position of the point
-*y - (float) The vertical position of the point
+* x - (float) The horizontal position of the point
+* y - (float) The vertical position of the point
 
 ### Return
 This function does not return anything.
