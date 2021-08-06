@@ -79,7 +79,7 @@ A type that stores the hue, saturation, light, and alpha of a color (HSLA). Hue 
 # CP_LINE_CAP_MODE
 Indicates how the ends of lines should be drawn. The default is CP_LINE_CAP_BUTT
 
-Valid Enums:
+## Valid Enums
 * CP_LINE_CAP_BUTT
 * CP_LINE_CAP_ROUND
 * CP_LINE_CAP_SQUARE
@@ -90,7 +90,7 @@ Valid Enums:
 # CP_LINE_JOINT_MODE
 Controls how sharp corners are when drawing. Default is CP_LINE_JOINT_BEVEL
 
-Valid Enums:
+## Valid Enums
 * CP_LINE_JOINT_ROUND
 * CP_LINE_JOINT_BEVEL
 * CP_LINE_JOINT_MITTER
@@ -102,7 +102,7 @@ Valid Enums:
 Controls the local origin for drawing functions.
 Center will draw objects from the center, corner will draw from the top left corner
 
-Valid Enums:
+## Valid Enums
 * CP_POSITION_CENTER
 * CP_POSITION_CORNER
 
@@ -115,7 +115,7 @@ Valid Enums:
 Controls the math that is done when two colors are drawn on top of each other.
 CP_BLEND_ALPHA is the default.
 
-Valid Enums:
+## Valid Enums
 * CP_BLEND_ALPHA - Blends the two colors together naturally
 * CP_BLEND_ADD - Adds the overlapping color values together
 * CP_BLEND_SUBTRACT - Subtracts the first color from the second color
@@ -129,7 +129,7 @@ Valid Enums:
 # CP_IMAGE_FILTER_MODE
 Chooses what math to use when anti-aliasing images
 
-Valid Enums:
+## Valid Enums
 * CP_IMAGE_FILTER_NEAREST - Filters the nearest pixel of the image, good for pixel art, has sharp edges
 * CP_IMAGE_FILTER_LINEAR - Attempts to blend all nearby pixels together to have smoother edges/lines
 
@@ -139,7 +139,7 @@ Valid Enums:
 # CP_IMAGE_WRAP_MODE
 Controls the math for what happens at the edge of textures.
 
-Valid Enums:
+## Valid Enums
 * CP_IMAGE_WRAP_CLAMP - Samples the edge of the border when drawing texels outside the image
 * CP_IMAGE_WRAP_CLAMP_EDGE - Samples the pixel closest to the edge of the border when drawing texels outside the image
 * CP_IMAGE_WRAP_REPEAT - Consistently repeats the image when drawing texels outside the image
@@ -151,7 +151,7 @@ Valid Enums:
 # CP_TEXT_ALIGN_HORIZONTAL
 Controls the horizontal alignment of text when drawing.
 
-Valid Enums:
+## Valid Enums
 * CP_TEXT_ALIGN_H_LEFT
 * CP_TEXT_ALIGN_H_CENTER
 * CP_TEXT_ALIGN_H_RIGHT
@@ -162,7 +162,7 @@ Valid Enums:
 # CP_TEXT_ALIGN_VERTICAL
 Controls the vertical alignment of text when drawing.
 
-Valid Enums:
+## Valid Enums
 * CP_TEXT_ALIGN_V_TOP
 * CP_TEXT_ALIGN_V_MIDDLE
 * CP_TEXT_ALIGN_V_BOTTOM
@@ -174,7 +174,7 @@ Valid Enums:
 # CP_SOUND_GROUP
 Allows for the organization of sounds within different groups
 
-Valid Enums:
+## Valid Enums
 * CP_SOUND_GROUP_0
 * CP_SOUND_GROUP_1
 * CP_SOUND_GROUP_2
