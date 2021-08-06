@@ -56,7 +56,7 @@ A type used to store loaded fonts.
 # CP_Color
 A type that stores red, green, blue, and alpha values of a color (RGBA). Each color is represented by a number between 0 and 255.
 
-Some common colors are:
+## Common Colors
 * black - CP_Color_Create(0, 0, 0, 255)
 * white - CP_Color_Create(255, 255, 255, 255)
 * gray 50% - CP_Color_Create(128, 128, 128, 255)
