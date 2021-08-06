@@ -28,7 +28,7 @@ CP_Vector CP_Vector_Set(float x, float y);
 * y (float) - The y value you want in the vector
 
 ### Return
-* CP_Vector - A vector with the given values
+* [CP_Vector](Types/#CP_Vector) - A vector with the given values
 
 ## Example
 ```C
@@ -56,7 +56,7 @@ CP_Vector CP_Vector_Zero();
 This function has no parameters
 
 ### Return
-* CP_Vector - A vector with the given values
+* [CP_Vector](Types/#CP_Vector) - A vector with the given values
 
 ## Example
 ```C
@@ -85,7 +85,7 @@ CP_Vector CP_Vector_Negate(CP_Vector v);
 * v ([CP_Vector](Types/#CP_Vector)) - The vector to negate the value in
 
 ### Return
-* CP_Vector - A vector with the negated values
+* [CP_Vector](Types/#CP_Vector) - A vector with the negated values
 
 ## Example
 ```C
@@ -116,7 +116,7 @@ CP_Vector CP_Vector_Add(CP_Vector a, CP_Vector b);
 * b ([CP_Vector](Types/#CP_Vector)) - The second vector to add
 
 ### Return
-* CP_Vector - The sum of the two vectors
+* [CP_Vector](Types/#CP_Vector) - The sum of the two vectors
 
 ## Example
 ```C
@@ -148,7 +148,7 @@ CP_Vector CP_Vector_Subtract(CP_Vector a, CP_Vector b);
 * b ([CP_Vector](Types/#CP_Vector)) - The vector that will be subtracted from a
 
 ### Return
-* CP_Vector - The difference of the two vectors
+* [CP_Vector](Types/#CP_Vector) - The difference of the two vectors
 
 ## Example
 ```C
@@ -181,7 +181,7 @@ CP_Vector CP_Vector_Scale(CP_Vector a, float scale);
 * scale (float) - The value to scale the vector by
 
 ### Return
-* CP_Vector - The scaled vector
+* [CP_Vector](Types/#CP_Vector) - The scaled vector
 
 ## Example
 ```C
@@ -212,7 +212,7 @@ CP_Vector CP_Vector_Normalize(CP_Vector vec);
 * vec ([CP_Vector](Types/#CP_Vector)) - The vector to normalize
 
 ### Return
-* CP_Vector - The normalized vector
+* [CP_Vector](Types/#CP_Vector) - The normalized vector
 
 ## Example
 ```C
@@ -244,7 +244,7 @@ CP_Vector CP_Vector_MatrixMultiply(CP_Matrix matrix, CP_Vector vec);
 * vec ([CP_Vector](Types/#CP_Vector)) - The vector to use in the multiplication
 
 ### Return
-* CP_Vector - The vector created by matrix * vec
+* [CP_Vector](Types/#CP_Vector) - The vector created by matrix * vec
 
 ## Example
 ```C
