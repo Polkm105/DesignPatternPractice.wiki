@@ -1,3 +1,5 @@
+***PARTIAL***
+
 This section contains all functions relating to CP_Math
 
 # Table Of Contents
