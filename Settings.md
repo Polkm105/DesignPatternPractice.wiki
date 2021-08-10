@@ -8,11 +8,11 @@ This section contains all functions relating to CP_Settings
 * [CP_Settings_Stroke](#CP_Settings_Stroke)
 * [CP_Settings_NoStroke](#CP_Settings_NoStroke)
 * [CP_Settings_StrokeWeight](#CP_Settings_StrokeWeight)
-* [CP_Settings_Tint](#CP_Settings_Tint)
-* [CP_Settings_NoTint](#CP_Settings_NoTint)
-* [CP_Settings_AntiAlias](#CP_Settings_AntiAlias)
-* [CP_Settings_LineCapMode](#CP_Settings_LineCapMode)
-* [CP_Settings_LineJointMode](#CP_Settings_LineJointMode)
+* [CP_Settings_Tint](#CP_Settings_Tint) NEW
+* [CP_Settings_NoTint](#CP_Settings_NoTint) NEW
+* [CP_Settings_AntiAlias](#CP_Settings_AntiAlias) NEW
+* [CP_Settings_LineCapMode](#CP_Settings_LineCapMode) NEW
+* [CP_Settings_LineJointMode](#CP_Settings_LineJointMode) NEW
 * [CP_Settings_RectMode](#CP_Settings_RectMode)
 * [CP_Settings_EllipseMode](#CP_Settings_EllipseMode)
 * [CP_Settings_ImageMode](#CP_Settings_ImageMode)
@@ -31,10 +31,162 @@ This section contains all functions relating to CP_Settings
 
 
 # CP_Settings_Fill
+This function sets the color of the next drawn shape or text.
+
+## Function
+```C
+void CP_Settings_Fill(CP_Color c);
+```
+
+### Parameters
+* c - (CP_Color) the color of the next shape
+
+### Return
+This function does not return anything.
+
+## Example
+```C
+void update() 
+{
+  // Create the color blue
+  CP_Color myColor = CP_Color_Create(0, 0, 255, 255);
+
+  // Set the shape color to blue
+  CP_Settings_Fill(myColor);
+
+  // Draw a rectangle at the origin
+  CP_Graphics_DrawRect(0, 0, 10.0f, 10.0f);
+}
+```
+
+## Related
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
+
 # CP_Settings_NoFill
+This function draws the next shape without a fill color.
+
+## Function
+```C
+void CP_Settings_NoFill(void);
+```
+
+### Parameters
+This function has no parameters.
+
+### Return
+This function does not return anything.
+
+## Example
+```C
+void update() 
+{
+  // Do not fill the shape
+  CP_Settings_NoFill();
+ 
+  // Draw a rectangle at the cursor position
+  CP_Graphics_DrawRect(mouseX, mouseY, 10.0f, 10.0f);
+}
+```
+
+## Related
+* [CP_Graphics_DrawRect](Graphics/#CP_Graphics_DrawRect)
+
 # CP_Settings_Stroke
+This function sets the color of the stroke for the next drawn shape.
+
+## Function
+```C
+void CP_Settings_Stroke(CP_Color c);
+```
+
+### Parameters
+* c - (CP_Color) the color to set the stroke to
+
+### Return
+This function does not return anything.
+
+## Example
+```C
+void update()
+{
+  // Create the color red
+  CP_Color myColor = CP_Color_Create(255, 0, 0, 255);
+
+  // Set the stroke color to red
+  CP_Settings_Stroke(myColor);
+
+  // Draw a circle at the cursor position
+  CP_Graphics_DrawCircle(CP_Input_GetMouseX(), CP_Input_GetMouseY(), 10.0f);
+}
+```
+
+## Related
+* [CP_Graphics_DrawCircle](Graphics/#CP_Graphics_DrawCircle)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Input_GetMouseX](Input/#CP_Input_GetMouseX)
+* [CP_Input_GetMouseY](Input/#CP_Input_GetMouseY)
+
 # CP_Settings_NoStroke
+This function draws the next shape without a stroke.
+
+## Function
+```C
+void CP_Settings_NoStroke(void);
+```
+
+### Parameters
+This function has no parameters.
+
+### Return
+This function does not return anything.
+
+## Example
+```C
+void update() 
+{
+  // Do not draw a stroke around the next shape
+  CP_Settings_NoStroke();
+
+  // Draw a circle at the cursor position
+  CP_Graphics_DrawCircle(CP_Input_GetMouseX(), CP_Input_GetMouseY(), 10.0f);
+}
+```
+
+## Related
+* [CP_Graphics_DrawCircle](Graphics/#CP_Graphics_DrawCircle)
+* [CP_Input_GetMouseX](Input/#CP_Input_GetMouseX)
+* [CP_Input_GetMouseY](Input/#CP_Input_GetMouseY)
+
 # CP_Settings_StrokeWeight
+This function modifies the thickness of the next drawn shape's stroke.
+
+## Function
+```C
+void CP_Settings_StrokeWeight(float weight);
+```
+
+### Parameters
+* width - (float) the thickness to set the stroke to
+
+### Return
+This function does not return anything.
+
+## Example
+```C
+void update() 
+{
+  // Sets the stroke of the next drawn shape to 1
+  CP_Settings_StrokeWeight(1.0f);
+
+  // Draw a circle at the origin
+  CP_Graphics_DrawCircle(0, 0, 10.0f);
+}
+```
+
+## Related
+* [CP_Graphics_DrawCircle](Graphics/#CP_Graphics_DrawCircle)
+
 # CP_Settings_Tint
 # CP_Settings_NoTint
 # CP_Settings_AntiAlias
