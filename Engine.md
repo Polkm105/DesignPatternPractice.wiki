@@ -181,7 +181,9 @@ int main(void)
 This sets the next state for the program to enter. This will call the shutdown function of the current state if own exists. Calling **CP_Engine_SetNextGameStateForced()** allows you to reset your current game state, while [CP_Engine_SetNextGameStateForced](#CP_Engine_SetNextGameStateForced) with the current game state will not.
 
 ## Function
+```C
 void CP_Engine_SetNextGameStateForced(FunctionPtr init, FunctionPtr update, FunctionPtr shutdown);
+```
 
 ### Parameters
 * init - (FunctionPtr) The name of the function called once when the state first begins. This can be NULL if no initialization is needed for your state.
