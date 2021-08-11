@@ -269,6 +269,46 @@ void update()
 * [CP_System_GetWindowHeight](System/#CP_System_GetWindowHeight)
 
 # CP_Settings_ImageMode
+Sets the mode to draw an image (similar to a rectangle) with a [CP_POSITION_MODE](Types/#CP_POSITION_MODE). Defaults to CP_POSITION_CENTER.
+
+## Function
+```C
+void CP_Settings_ImageMode(CP_POSITION_MODE mode);
+```
+
+### Parameters
+* mode - ([CP_POSITION_MODE](Types/#CP_POSITION_MODE)) The mode to draw images with.
+
+### Return
+This function does not return anything.
+
+## Example
+```C
+CP_Image justin_face;
+
+void init()
+{
+  justin_face = CP_Image_Load("./Assets/justin1.png");
+  CP_Settings_ImageMode(CP_POSITION_CORNER);
+}
+
+float rotation = 0;
+void update()
+{
+  CP_Graphics_ClearBackground(CP_Color_Create(255, 255, 255, 255));
+  CP_Image_DrawAdvanced(justin_face, CP_Input_GetMouseX(), CP_Input_GetMouseY(), 100, 150, 255, rotation);
+  rotation++;
+}
+```
+
+## Related
+* [CP_Graphics_ClearBackground](Graphics/#CP_Graphics_ClearBackground)
+* [CP_Color_Create](Color/#CP_Color_Create)
+* [CP_Image_Load](Image/#CP_Image_Load)
+* [CP_Image_DrawAdvanced](Image/#CP_Image_DrawAdvanced)
+* [CP_Input_GetMouseX](Input/#CP_Input_GetMouseX)
+* [CP_Input_GetMouseY](Input/#CP_Input_GetMouseY)
+
 # CP_Settings_BlendMode
 # CP_Settings_ImageFilterMode
 # CP_Settings_ImageWrapMode
